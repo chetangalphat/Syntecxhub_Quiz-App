@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- CATEGORY SCREEN -->
+    <div id="category-screen">
+      <h2>Select Category</h2>
+      <button onclick="selectCategory('html')">HTML</button>
+      <button onclick="selectCategory('css')">CSS</button>
+      <button onclick="selectCategory('js')">JavaScript</button>
+    </div>
+
+    <!-- LEVEL SCREEN -->
+    <div id="level-screen" class="hidden">
+      <h2 id="level-title"></h2>
+      <button onclick="startLevel(1)">Level 1</button>
+      <button onclick="startLevel(2)">Level 2</button>
+    </div>
+
+    <!-- QUIZ SCREEN -->
+    <div id="quiz-screen" class="hidden">
+      <h3 id="question-text"></h3>
+      <div id="options"></div>
+      <button id="next-btn" onclick="nextQuestion()">Next</button>
+    </div>
+
+    <!-- RESULT SCREEN -->
+    <div id="result-screen" class="hidden">
+      <h2>Your Score: <span id="score"></span>/5</h2>
+      <button onclick="restart()">Restart</button>
+    </div>
+
+  </div>
+
+<script src="script.js"></script>
+</body>
+</html>
